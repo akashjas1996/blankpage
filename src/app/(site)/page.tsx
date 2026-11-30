@@ -13,14 +13,11 @@ export default function HomePage() {
 
         <section className="section" id="work" aria-labelledby="work-title">
           <div className="wrap quiet-make">
-            <h2 id="work-title" className="index">
-              <span>01</span> / Selected work
-            </h2>
-            <p className="quiet-line">Nothing here yet.</p>
-            <TextLink href="/start">Start something</TextLink>
+            <h2 id="work-title" className="quiet-line">Software for public services.</h2>
+            <p>We pursue government IT work in portals, workflow systems and ongoing support.</p>
+            <TextLink href="/government">Government IT and delivery partnerships</TextLink>
           </div>
         </section>
-
         <section className="section" aria-labelledby="make-title">
           <div className="wrap quiet-make">
             <p className="index">
