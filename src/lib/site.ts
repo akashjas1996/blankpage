@@ -153,6 +153,7 @@ export const stages = [
 ] as const;
 
 export const nav = [
+  { href: "/government", label: "Government IT" },
   { href: "/work", label: "Work" },
   { href: "/capabilities", label: "Capabilities" },
   { href: "/about", label: "About" },
